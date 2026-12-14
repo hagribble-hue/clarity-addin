@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clarity Style</title>
+<script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+<style>
+body{margin:0;padding:16px;font:14px/1.5 system-ui,sans-serif;color:#14211f;background:#fff}
+button{font:600 14px system-ui,sans-serif;min-height:40px;padding:0 14px;border-radius:7px;border:1px solid #0f5e59;background:#fff;color:#0f5e59;cursor:pointer}
+button.primary{background:#0f5e59;color:#fff}
+.stack{display:flex;flex-direction:column;gap:10px}
+.note{background:#e0efec;border-radius:7px;padding:10px 12px;font-size:13px}
+.change{border:1px solid #d3dcda;border-radius:7px;padding:10px;display:flex;gap:10px;align-items:center}
+.change div{flex:1}
+#preview{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf1f1;border-radius:7px;padding:12px}
+</style>
+</head>
+<body>
+<div class="stack">
+  <div class="note">Demo. No AI is connected and your email is not sent anywhere. Rewrites follow fixed sample rules.</div>
+  <button type="button" id="sample">Insert sample draft (empty email only)</button>
+  <button type="button" class="primary" id="match">Match company style</button>
+  <div id="status" role="status"></div>
+  <div id="list" class="stack"></div>
+  <div id="preview" hidden></div>
+  <div class="note" id="warn" hidden>Using this version replaces the whole message with plain text, including formatting, signature and any earlier replies. Try it on a new email.</div>
+  <button type="button" class="primary" id="use" hidden>Put this version in my email</button>
+  <button type="button" id="restore" hidden>Restore my original words</button>
+</div>
+<script src="taskpane.js"></script>
+</body>
+</html>
